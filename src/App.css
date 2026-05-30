@@ -1,0 +1,53 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fb;
+  color: #1f2937;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 520px;
+  padding: 32px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-size: 32px;
+}
+
+.lista-disciplinas h2 {
+  margin: 0 0 16px;
+  font-size: 24px;
+}
+
+.lista-disciplinas ul {
+  margin: 0;
+  padding-left: 24px;
+  text-align: left;
+}
+
+.lista-disciplinas li {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.lista-disciplinas li:last-child {
+  margin-bottom: 0;
+}
